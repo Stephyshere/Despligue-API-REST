@@ -18,8 +18,7 @@ import com.hellin.despliegue_pets.repository.IPetRepository;
  */
 
 public class ControllerPets {
-
-    private IPetRepository petRepository;
+private IPetRepository petRepository;
 /**
  * Constructor del controlador
  * @param petRepository repositorio para consultar en la base de datos
